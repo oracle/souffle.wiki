@@ -46,12 +46,13 @@ and (2) perform the relational algebra operations on disk using a relational dat
 
 ## Contributors
 
-Bernhard Scholz: project lead, design and implementation
-Herbert Jordan: high-performance parallel data-structures, language extensions including records and components, static type system, major refactoring of the system
-Paul Subotic: index selection for relations
-Raihaan Amod: profiler
-Alex Jordan: support designing/implementing the object-oriented C++ interface for Soufflé
-Nicholas Allen: refactoring of the front-end
+ * **Bernhard Scholz**: project lead, design and implementation
+ * **Herbert Jordan**: high-performance parallel data-structures, language extensions including records and components, static type system, major refactoring of the system
+
+ * **Paul Subotic**: index selection for relations
+ * **Raihaan Amod**: profiler
+ * **Alex Jordan**: support designing/implementing the object-oriented C++ interface for Soufflé
+ * **Nicholas Allen**: refactoring of the front-end
 
 #### Why the name Souffle?
 <sub>
