@@ -4,7 +4,9 @@
 
 For building and installing Souffle, following software must be installed:
 
-* Make, Autoconf tools, GNU G++ supporting C++11 (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK
+* Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK
+
+CLANG++ with OpenMP support can be used as an alternative for G++.
 
 ### Ubuntu/Debian Build
 
@@ -25,7 +27,7 @@ The Soufflé project follows automake/autoconf conventions for configuring, inst
 ```
 
 
-# MAC OS X Build
+### MAC OS X Build
 
 On a MAC OS X system, following command installs the necessary packages:
 ```
@@ -45,7 +47,7 @@ sh ./bootstrap
 make
 ```
 
-# Testing Soufflé
+### Testing Soufflé
 
 With 
 ```
@@ -53,7 +55,7 @@ With
 ```
 numerous unit tests and regression tests are performed. This may take up to 45min. 
 
-# Installing Soufflé 
+### Installing Soufflé 
 
 If you would like to install Soufflé in your system, specify an installation directory with `./configure --prefix=<install-dir>`. The executable, scripts, and header files will be stored in the directory ```<install-dir>```. Use an absolute path for ```<install-dir>```. Type 
 ```
@@ -65,7 +67,7 @@ to install Soufflé. By setting the path variable
 ``` 
 the Soufflé commands ```souffle``` and ```souffle-profile``` are available to the users.
 
-# Running a simple example 
+# Running a Simple Example 
 
 Create the following Datalog program and save it to `reachable.dl`.
 
