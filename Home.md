@@ -44,6 +44,15 @@ and (2) perform the relational algebra operations on disk using a relational dat
  * `Bernhard Scholz, Herbert Jordan, Pavle Subotic, Till Westmann: On fast large-scale program analysis in Datalog. CC 2016: 196-206`
  * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
 
+## Contributors
+
+Bernhard Scholz: project lead, design and implementation
+Herbert Jordan: high-performance parallel data-structures, language extensions including records and components, static type system, major refactoring of the system
+Paul Subotic: index selection for relations
+Raihaan Amod: profiler
+Alex Jordan: support designing/implementing the object-oriented C++ interface for Soufflé
+Nicholas Allen: refactoring of the front-end
+
 #### Why the name Souffle?
 <sub>
 Soufflé  is short for Systematic, Ontological, Undiscovered Fact Finding Logic Engine. The EDB represents the
