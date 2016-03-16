@@ -10,14 +10,16 @@ the execution of static program analyses written in Datalog scalable for large c
 Hence, new high-performance execution models are required that go beyond state of-the art
 techniques. Soufflé differs from existing Datalog implementations. Soufflé aims to be a
 computational machinery for static program analyses solely without the database
-management aspects. For this reason, new compilation techniques are investigated such as improved semi-naive evaluation, staged-compilation with a new abstract machine, partial evaluation, and parallelization for achieving high performance.
+management aspects. For this reason, new compilation techniques are investigated such as improved semi-naive evaluation, staged-compilation with a new abstract machine, partial evaluation, and parallelisation for achieving high performance.
 
-This research effort differs from existing Datalog research: In this research project, the Soufflé datalog compiler aims to be a computational machinery rather than a front-end language for a relational database. The major research questions in the Soufflé project are centered around:
+The major research questions in the Soufflé project are centered around:
 * How to translate declarative rules to imperative programs efficiently on modern
 computer hardware including multi-core computers and heterogeneous systems to obtain peak performance
 (SIMDs, GPGPUs, clusters, etc.)?
 * What domain specific language extensions of Datalog are necessary in Soufflé
 expressing static program analyses and its development more effectively?
+
+The contributors of souffle and its history can be found [here](Contributors).
 
 ## Datalog Translation
 
