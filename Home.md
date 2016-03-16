@@ -51,9 +51,9 @@ and (2) perform the relational algebra operations on disk using a relational dat
  * **Alex Jordan**: support designing/implementing the object-oriented C++ interface for Soufflé
  * **Nicholas Allen**: refactoring of the front-end
 
-The contributors of souffle and its history can be found [here](Contributors).
+Soufflé's history can be found [here](Contributors).
 
-#### Why the name Souffle?
+#### Why the name Soufflé?
 <sub>
 Soufflé  is short for Systematic, Ontological, Undiscovered Fact Finding Logic Engine. The EDB represents the
 uncooked Soufflé  and the IDB causes the Soufflé  to rise, i.e., monotonically increasing knowledge. When it stops rising and a fixed-point is reached, the result is a puffed-up ready-to-eat Soufflé. Big thanks to Nicholas Allen and Diane Corney for finding a translation :+1:.
