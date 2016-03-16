@@ -14,8 +14,7 @@ management aspects. For this reason, new compilation techniques are investigated
 
 The major research questions in the Soufflé project are centered around:
 * How to translate declarative rules to imperative programs efficiently on modern
-computer hardware including multi-core computers and heterogeneous systems to obtain peak performance
-(SIMDs, GPGPUs, clusters, etc.)?
+computer hardware including multi-core computers?
 * What domain specific language extensions of Datalog are necessary in Soufflé
 expressing static program analyses and its development more effectively?
 
