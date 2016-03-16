@@ -7,12 +7,12 @@ Prior to Soufflé, preliminary work on Datalog translation for static program an
 After completion of the pilot project, Soufflé commenced in 2014. The project was lead and developed by Bernhard Scholz with Paul Subotic (a research assistant/intern from University College London), Herbert Jordan (a research assistant/intern from the University of Innsbruck), and Raihaan Amod (a visiting student from the University of Queensland). We received support from Alex Jordan (Oracle Labs) to develop an object-oriented interface for C++ programs and Nicholas Allen (Oracle Labs), who refactored the front-end of the Soufflé compiler in late 2015. Numerous input was received by the users of Soufflé including Behnaz Hassanshahi (a research assistant/intern from the National University of Singapore), Stepan Sindelar (a research assistant/intern from the Charles University in Prague), Raghavendra R. Ramesh (Oracle Labs), Francois Gauthier (Oracle Labs), Yi Lu (Oracle Labs), and Paddy Krishnan (Oracle Labs).
 
 The current contributors with their contributions are listed below:
- * Bernhard Scholz: project lead, design and implementation
- * Herbert Jordan: high-performance parallel data-structures, language extensions, major refactoring of the system
- * Paul Subotic: index selection for relations
- * Raihaan Amod: profiler 
- * Alex Jordan: support designing/implementing the object-oriented C++ interface for Soufflé
- * Nicholas Allen: refactoring of the front-end
+ * **Bernhard Scholz**: project lead, design and implementation
+ * **Herbert Jordan**: high-performance parallel data-structures, language extensions, major refactoring of the system
+ * **Paul Subotic**: index selection for relations
+ * **Raihaan Amod**: profiler 
+ * **Alex Jordan**: support designing/implementing the object-oriented C++ interface for Soufflé
+ * **Nicholas Allen**: refactoring of the front-end
 
 ## Publications
  * `Bernhard Scholz, Herbert Jordan, Pavle Subotic, Till Westmann: On fast large-scale program analysis in Datalog. CC 2016: 196-206`
