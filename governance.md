@@ -5,9 +5,9 @@
 The Soufflé project is managed and maintained by Oracle Labs for the benefit of internal and third-party users. Ongoing development by Oracle staff is primarily focused on meeting needs of internal Oracle customers, however where possible this will be done without prejudice to third-party users. Contributions from third-parties are welcome and accepted as long as they meet general technical requirements and do not prejudice other users of Soufflé (internal or external).
 
 Current Project Board:
-* Project Lead: Bernhard Scholz
-* Technical Lead: Nathan Keynes
-* Project Chair: Paddy Krishnan
+* Project Lead: Bernhard Scholz, The University of Sydney
+* Technical Lead: Nathan Keynes, Oracle Labs
+* Project Chair: Paddy Krishna, Oracle Labs
  
 ## Key Roles
 ### Project Board
