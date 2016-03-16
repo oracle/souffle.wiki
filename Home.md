@@ -19,8 +19,6 @@ computer hardware including multi-core computers and heterogeneous systems to ob
 * What domain specific language extensions of Datalog are necessary in Soufflé
 expressing static program analyses and its development more effectively?
 
-The contributors of souffle and its history can be found [here](Contributors).
-
 ## Datalog Translation
 
 We introduce a novel compilation technique that translates a Datalog program to a native
@@ -52,6 +50,8 @@ and (2) perform the relational algebra operations on disk using a relational dat
  * **Raihaan Amod**: profiler
  * **Alex Jordan**: support designing/implementing the object-oriented C++ interface for Soufflé
  * **Nicholas Allen**: refactoring of the front-end
+
+The contributors of souffle and its history can be found [here](Contributors).
 
 #### Why the name Souffle?
 <sub>
