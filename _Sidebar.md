@@ -6,6 +6,6 @@
 
 [Design of Souffle](Internals)
 
-[Contributors](Contributors)
+[Contributors & History](Contributors)
 
 [Open Source Governance](governance)
