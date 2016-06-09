@@ -40,7 +40,7 @@ and (2) perform the relational algebra operations on disk using a relational dat
 ## Publications
  * `Bernhard Scholz, Herbert Jordan, Pavle Subotic, Till Westmann: On fast large-scale program analysis in Datalog. CC 2016: 196-206`
  * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
- * `Herbert Jordan, Bernhard Scholz, Pavle Subotic: Souffle:On Synthesis of Program Analyzers?. CAV'2016 (to appear)
+ * `Herbert Jordan, Bernhard Scholz, Pavle Subotic: Souffle:On Synthesis of Program Analyzers?. CAV'2016 (to appear)`
 
 ## Contributors
 
