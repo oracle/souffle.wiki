@@ -6,7 +6,7 @@ Prior to Soufflé, preliminary work on Datalog translation for static program an
 
 After completion of the pilot project, project Soufflé formally commenced at Oracle Labs/Brisbane in 2014. Bernhard Scholz was the project lead in his role as visiting professor at Oracle Labs/Brisbane. Other team members were  research interns Paul Subotic, Herbert Jordan, and  visiting student Raihaan Amod. 
 
-Support was received from researcher Alex Jordan who developed an object-oriented interface for C++ programs and research engineer Nicholas Allen, who refactored the front-end of the Soufflé compiler in late 2015. Numerous inputs was received from the users of Soufflé including research interns Behnaz Hassanshahi, Stepan Sindelar, and researchers Raghavendra K. R., Francois Gauthier, Paddy Krishnan and Yi Lu.
+Support was received from others at Oracle Labs: Alex Jordan  developed an object-oriented interface for C++ programs and  Nicholas Allen, who refactored the front-end of the Soufflé compiler in late 2015. Numerous inputs was received from the users of Soufflé in Oracle Labs/Brisbane including then research interns Behnaz Hassanshahi, Stepan Sindelar, and Raghavendra K. R., Francois Gauthier, Paddy Krishnan and Yi Lu.
 
 The project highlights the international nature of the collaboration with the research assistants and students coming to Oracle Labs/Brisbane from all over the world: Kostyantyn Vorobyov from Bond University, Australia, Paul Subotic from UCL, UK, Herbert Jordan was from University of Innsbruck, Austria, Raihaan Amod from The University of Queensland, Australia, Behnaz Hassanshahi from NUS, Singapore and Stepan Sindelar from The Charles University in the
  Czech Republic.
