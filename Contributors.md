@@ -1,6 +1,6 @@
 # Contributors & History
 
-Prior to Soufflé, preliminary work on Datalog translation for static program analysis commenced at Oracle Labs/Brisbane in December 2013. A source-to-source translator from Datalog to SQL was developed. This pilot project was lead and developed by [Bernhard Scholz](http://www.it.usyd.edu.au/~scholz) who was at Oracle Labs/Brisbane as a visiting professor from The University of Sydney with research assistant Kostyantyn Voroboyov. For the source-to-source translator valuable input was given by Till Westmann (a software architect in the Oracle Labs at that time). The findings of the source-to-source translator were published in:
+Prior to Soufflé, preliminary work on Datalog translation for static program analysis commenced at Oracle Labs/Brisbane in December 2013. A source-to-source translator from Datalog to SQL was developed. This pilot project was lead and developed by [Bernhard Scholz](http://www.it.usyd.edu.au/~scholz) who was at Oracle Labs/Brisbane as a visiting professor from The University of Sydney along with research assistant Kostyantyn Voroboyov. Till Westmann (a software architect in the Oracle Labs at that time) gave valuable input on the source-to-source translator. The findings of the source-to-source translator were published in:
 
  * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
 
