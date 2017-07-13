@@ -4,11 +4,11 @@ Prior to Soufflé, preliminary work on Datalog translation for static program an
 
  * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
 
-After completion of the pilot project, Soufflé commenced also at Oracle Labs/Brisbane in 2014. Bernhard Scholz was the project lead in his role as visiting professor at Oracle Labs/Brisbane. He was assisted in this by research assistants Paul Subotic and Herbert Jordan, and the visiting student Raihaan Amod. Support was received from Alex Jordan to develop an object-oriented interface for C++ programs and Nicholas Allen, who refactored the front-end of the Soufflé compiler in late 2015. Numerous inputs was received by the users of Soufflé including Behnaz Hassanshahi, Stepan Sindelar, Raghavendra K. R., Francois Gauthier, Paddy Krishnan and Yi Lu.
+After completion of the pilot project, Soufflé formally commenced at Oracle Labs/Brisbane in 2014. Bernhard Scholz was the project lead in his role as visiting professor at Oracle Labs/Brisbane. He was assisted in this by research assistants Paul Subotic and Herbert Jordan, and the visiting student Raihaan Amod. Support was received from Alex Jordan to develop an object-oriented interface for C++ programs and Nicholas Allen, who refactored the front-end of the Soufflé compiler in late 2015. Numerous inputs was received by the users of Soufflé including Behnaz Hassanshahi, Stepan Sindelar, Raghavendra K. R., Francois Gauthier, Paddy Krishnan and Yi Lu.
 
-(a research assistant/intern from the National University of Singapore), Stepan Sindelar (a research assistant/intern from the Charles University in Prague), Raghavendra K. Ramesh (Oracle Labs), Francois Gauthier (Oracle Labs), Yi Lu (Oracle Labs), and Paddy Krishnan (Oracle Labs).
+The project highlights the international nature of the collaboration with the research assistants and students coming to Oracle Labs/Brisbane from all over the world: Kostyantyn Vorobyov from Bond University, Australia, Paul Subotic from UCL, UK, Herbert Jordan was from University of Innsbruck, Austria, Raihaan Amod from The University of Queensland, Australia, Behnaz Hassanshahi from NUS, Singapore and Stepan Sindelar from The Charles University in the
+ Czech Republic.
 
-(a research assistant/intern from University College London), Herbert Jordan (a research assistant/intern from the University of Innsbruck), and Raihaan Amod (a visiting student from the University of Queensland).  
 
 The current contributors with their code contributions are listed below:
  * **Bernhard Scholz**: project lead, design and implementation
