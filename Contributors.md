@@ -4,7 +4,7 @@ In December 2013, prior to Soufflé, preliminary work on Datalog translation for
 
  * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
 
-After the successful pilot, Soufflé was formally commenced as an Oracle Labs project in 2014. Bernhard Scholz was the project lead with assistance from Oracle Labs research interns Paul Subotic, Herbert Jordan, and  visiting student Raihaan Amod. 
+In 2014, after the successful pilot, Soufflé was formally commenced as an Oracle Labs project. Bernhard Scholz was the project lead with assistance from Oracle Labs research interns Paul Subotic, Herbert Jordan, and  visiting student Raihaan Amod. 
 
 Other Oracle Labs employees who contributed to the project include:
  * [Alex Jordan](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:2133)  developed an object-oriented interface for C++ programs
