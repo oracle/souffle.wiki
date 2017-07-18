@@ -9,6 +9,7 @@ In 2014, after the successful pilot, Soufflé was formally commenced as an Oracl
 Other Oracle Labs employees who contributed to the project included:
   * [Nicholas Allen](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:199) who refactored the front-end of the Soufflé compiler in late 2015.
   * [Alexander Jordan](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:2133) who developed an object-oriented interface for C++ programs.
+
 with feedback on different aspects of the project from
 *Research Assistants [Behnaz Hassanshahi](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:2193), [Stepan Sindelar](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:2231)
 * Employees [Francois Gauthier](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:2080), [Paddy Krishnan](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:986), [Raghavendra K. R.](https://labs.oracle.com/pls/apex/f?p=labs:bio:0:1919), and [Yi Lu](https://labs.oracle.com/pls/apex/f?p=labs%3Abio%3A0%3A1625).
