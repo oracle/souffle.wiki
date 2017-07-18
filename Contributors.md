@@ -17,7 +17,7 @@ The project highlights the international nature of the collaboration with the re
 
 Soufflé was open-sourced in March 2016.
 
-The current contributors with their code contributions are listed below:
+The  contributors at the time of oper sourcing with their code contributions are:
  * **Bernhard Scholz**: project lead, design and implementation
  * **Herbert Jordan**: high-performance parallel data-structures, language extensions including records and components, static type system, major refactoring of the system
  * **Paul Subotic**: index selection for relations
